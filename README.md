@@ -123,8 +123,9 @@ Flask-based marketplace connecting street food vendors directly with wholesale s
 + [DONE]    Netflix-Clone - frontend UI clone shipped
 + [DONE]    Learnex (NikhilRW) - contributing to mobile learning app
 + [DONE]    VerifAi - AI-powered misinformation detection platform
++ [DONE]    Elevo - AI-powered interview preparation platform
   [BUILD]   DSA-Prep - ongoing problem-solving practice
-- [PENDING] Elevo - AI-powered interview preparation platform
+- [PENDING] AlankarAI
 ```
 
 <br/>
